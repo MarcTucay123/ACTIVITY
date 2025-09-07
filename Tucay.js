@@ -22,7 +22,7 @@ let {name, age}=owner
 
 
 console.log("Car: ", brand, model, `(${year})`);
-console.log("Owner: ", name, "Age: ", age );
+console.log("Owner: ", `${name},`, "Age: ", age );
 
 
 const grades = [75, 80, 90];
